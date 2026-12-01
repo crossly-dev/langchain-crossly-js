@@ -1,0 +1,40 @@
+{
+  "name": "@crossly/langchain",
+  "version": "0.1.0",
+  "description": "LangChain.js tools for Crossly: search, crosspost and delist listings, manage inventory, ship orders, answer offers and read sales across eBay, Poshmark, Mercari, Depop and more.",
+  "keywords": ["langchain", "langchainjs", "crossly", "agents", "tools", "crosslisting", "reselling", "ebay", "poshmark", "mercari", "depop"],
+  "homepage": "https://github.com/crossly-dev/langchain-crossly-js#readme",
+  "bugs": "https://github.com/crossly-dev/langchain-crossly-js/issues",
+  "repository": { "type": "git", "url": "git+https://github.com/crossly-dev/langchain-crossly-js.git" },
+  "license": "MIT",
+  "author": "Crossly <support@crossly.net> (https://crossly.net)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md", "LICENSE", "CHANGELOG.md"],
+  "sideEffects": false,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "@langchain/core": "^1.0.0"
+  },
+  "dependencies": {
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@langchain/core": "^1.5.1",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  },
+  "publishConfig": { "access": "public", "provenance": true }
+}
